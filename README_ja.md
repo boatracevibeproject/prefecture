@@ -12,6 +12,9 @@
 [![keepalive](https://github.com/boatracevibeproject/prefecture/actions/workflows/keepalive.yml/badge.svg)](https://github.com/boatracevibeproject/prefecture/actions/workflows/keepalive.yml)
 [![dependabot-updates](https://github.com/boatracevibeproject/prefecture/actions/workflows/dependabot/dependabot-updates/badge.svg)](https://github.com/boatracevibeproject/prefecture/actions/workflows/dependabot/dependabot-updates)
 
+> [!WARNING]
+> **開発終了（アーカイブ済み）**: BVP の中でこのパッケージを使うものが無くなったため、開発を終了しました。公開済みの版は Packagist から引き続きインストールできますが、今後の変更は行いません。
+
 都道府県・地方の番号、名称（漢字・ひらがな・カタカナ・英語）、および都道府県が属する地方を相互に変換する小さなユーティリティライブラリです。PHP 8.1 の enum で実装されています。
 
 ## Why

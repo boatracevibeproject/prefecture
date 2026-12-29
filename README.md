@@ -12,6 +12,9 @@
 [![keepalive](https://github.com/boatracevibeproject/prefecture/actions/workflows/keepalive.yml/badge.svg)](https://github.com/boatracevibeproject/prefecture/actions/workflows/keepalive.yml)
 [![dependabot-updates](https://github.com/boatracevibeproject/prefecture/actions/workflows/dependabot/dependabot-updates/badge.svg)](https://github.com/boatracevibeproject/prefecture/actions/workflows/dependabot/dependabot-updates)
 
+> [!WARNING]
+> **No longer maintained (archived)**: nothing in the BVP organization depends on this package any more. Released versions stay installable from Packagist, but no further changes will be made.
+
 A small utility library for converting between Japanese prefecture/region numbers, names (kanji, hiragana, katakana, English), and the region each prefecture belongs to — backed by native PHP 8.1 enums.
 
 ## Why
